@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>عنبر — متجر العطور</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="announcement">
+    <span>توصيل مجاني للطلبات فوق 300 ر.س</span>
+    <button aria-label="إغلاق الإعلان">×</button>
+  </div>
+
+  <header>
+    <a class="brand" href="#" aria-label="عنبر الرئيسية">
+      <span class="brand-mark">ع</span>
+      <span><strong>عنبر</strong><small>ANBAR</small></span>
+    </a>
+    <nav aria-label="التنقل الرئيسي">
+      <a class="active" href="#shop">الرئيسية</a>
+      <a href="#shop">العطور الرجالية</a>
+      <a href="#shop">العطور النسائية</a>
+      <a href="#collections">المجموعات</a>
+      <a href="#story">قصتنا</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-btn" aria-label="البحث" id="searchBtn">
+        <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
+      </button>
+      <button class="icon-btn" aria-label="المفضلة">
+        <svg viewBox="0 0 24 24"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8l1.1 1.1L12 21l7.8-7.5 1.1-1.1a5.5 5.5 0 0 0-.1-7.8Z"/></svg>
+      </button>
+      <button class="icon-btn cart-btn" aria-label="سلة التسوق" id="cartBtn">
+        <svg viewBox="0 0 24 24"><path d="M3 3h2l2.4 11.2a2 2 0 0 0 2 1.6h7.7a2 2 0 0 0 2-1.6L21 7H6"/><circle cx="10" cy="20" r="1"/><circle cx="18" cy="20" r="1"/></svg>
+        <span class="cart-count" id="cartCount">0</span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-content">
+        <p class="eyebrow">مجموعة الخريف الجديدة</p>
+        <h1>أثر لا يُنسى،<br><em>بروّادعِها.</em></h1>
+        <p class="hero-text">اكتشف عطوراً استثنائية صُنعت من أجود المكونات لتحكي قصتك وترافقك أينما كنت.</p>
+        <a class="primary-btn" href="#shop">تسوّق المجموعة <span>←</span></a>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-glow"></div>
+        <img src="assets/hero.svg" alt="زجاجة عطر فاخرة">
+        <div class="scent-note note-one"><span>خشب الصندل</span></div>
+        <div class="scent-note note-two"><span>العود الهندي</span></div>
+      </div>
+    </section>
+
+    <section class="categories" id="collections" aria-label="تصنيفات العطور">
+      <a href="#shop" class="category-card">
+        <img src="assets/category-men.svg" alt="عطر رجالي">
+        <div><span>رجالي</span><strong>ذو حضور لا يُخطأ</strong></div>
+      </a>
+      <a href="#shop" class="category-card">
+        <img src="assets/category-women.svg" alt="عطر نسائي">
+        <div><span>نسائي</span><strong>أناقة بطابع خاص</strong></div>
+      </a>
+      <a href="#shop" class="category-card">
+        <img src="assets/category-oud.svg" alt="مجموعة العود">
+        <div><span>العود والبخور</span><strong>أصالة الشرق</strong></div>
+      </a>
+    </section>
+
+    <section class="products" id="shop">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">مختاراتنا</p>
+          <h2>الأكثر رواجاً</h2>
+        </div>
+        <div class="filters" role="tablist">
+          <button class="active" data-filter="all">الكل</button>
+          <button data-filter="men">رجالي</button>
+          <button data-filter="women">نسائي</button>
+        </div>
+      </div>
+
+      <div class="product-grid">
+        <article class="product-card" data-category="men">
+          <div class="product-image">
+            <span class="badge">الأكثر مبيعاً</span>
+            <button class="heart" aria-label="إضافة للمفضلة">♡</button>
+            <img src="assets/bottle-amber.svg" alt="عطر سُكينة">
+          </div>
+          <div class="product-info">
+            <p class="product-type">عطر رجالي</p>
+            <h3>سُكينة الليل</h3>
+            <p class="notes">عود · عنبر · خشب الصندل</p>
+            <div class="product-bottom"><strong>420 ر.س</strong><button class="add-btn" data-name="سُكينة الليل">إضافة للسلة <span>+</span></button></div>
+          </div>
+        </article>
+
+        <article class="product-card" data-category="women">
+          <div class="product-image">
+            <button class="heart" aria-label="إضافة للمفضلة">♡</button>
+            <img src="assets/bottle-rose.svg" alt="عطر ورد">
+          </div>
+          <div class="product-info">
+            <p class="product-type">عطر نسائي</p>
+            <h3>ورد الشرق</h3>
+            <p class="notes">ورد دمشقي · زعفران · مسك</p>
+            <div class="product-bottom"><strong>360 ر.س</strong><button class="add-btn" data-name="ورد الشرق">إضافة للسلة <span>+</span></button></div>
+          </div>
+        </article>
+
+        <article class="product-card" data-category="men">
+          <div class="product-image">
+            <span class="badge new">جديد</span>
+            <button class="heart" aria-label="إضافة للمفضلة">♡</button>
+            <img src="assets/bottle-gold.svg" alt="عطر عود">
+          </div>
+          <div class="product-info">
+            <p class="product-type">عطر للجنسين</p>
+            <h3>ذهب العود</h3>
+            <p class="notes">عود كمبودي · تنفثلا · فانيلا</p>
+            <div class="product-bottom"><strong>520 ر.س</strong><button class="add-btn" data-name="ذهب العود">إضافة للسلة <span>+</span></button></div>
+          </div>
+        </article>
+
+        <article class="product-card" data-category="women">
+          <div class="product-image">
+            <button class="heart" aria-label="إضافة للمفضلة">♡</button>
+            <img src="assets/bottle-musk.svg" alt="عطر مسك">
+          </div>
+          <div class="product-info">
+            <p class="product-type">عطر نسائي</p>
+            <h3>مسك الحرير</h3>
+            <p class="notes">مسك أبيض · فواكه · أمبر</p>
+            <div class="product-bottom"><strong>390 ر.س</strong><button class="add-btn" data-name="مسك الحرير">إضافة للسلة <span>+</span></button></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="story" id="story">
+      <div class="story-image">
+        <img src="assets/story.svg" alt="صناعة العطور">
+      </div>
+      <div class="story-content">
+        <p class="eyebrow">من قلب الشرق</p>
+        <h2>فن العطر،<br>بروح عربية أصيلة</h2>
+        <p>نختار أجود الزيوت والمكونات الطبيعية من أرضها الأصلية، ونمزجها بيد أمهر صُنّاع العطور لتقدم لك تجربة استثنائية تدوم.</p>
+        <a href="#">اكتشف قصتنا <span>←</span></a>
+      </div>
+    </section>
+  </main>
+
+  <div class="search-overlay" id="searchOverlay">
+    <button class="close-search" id="closeSearch" aria-label="إغلاق البحث">×</button>
+    <div class="search-box"><input type="search" placeholder="ابحث عن عطرك المفضل"><button>بحث</button></div>
+  </div>
+
+  <aside class="cart-panel" id="cartPanel" aria-label="سلة التسوق">
+    <div class="cart-head"><h3>سلة التسوق</h3><button id="closeCart" aria-label="إغلاق السلة">×</button></div>
+    <div class="cart-items" id="cartItems"><p class="empty-cart">السلة فارغة حالياً</p></div>
+  </aside>
+  <div class="overlay" id="overlay"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
